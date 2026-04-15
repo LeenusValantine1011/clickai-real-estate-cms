@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+client/dist/
+
+# Environment variables — never commit these
+.env
+.env.*
+!.env.example
+
+# Uploaded files — stored in Cloudinary in production
+server/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+._*
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Prisma
+server/prisma/migrations/*.lock
+
+# Screenshots / debug images (generated during dev)
+*.png
+*.jpg
+!client/public/**/*.png
+!client/public/**/*.jpg
